@@ -1146,7 +1146,7 @@ html:lang(ar) .hero-lede {
   background: var(--color-sage);
 }
 
-.plan--family {
+.plan--premium {
   box-shadow: inset 0 3px 0 var(--color-pine), var(--edge-lift);
 }
 
@@ -1189,7 +1189,7 @@ html:lang(ar) .hero-lede {
   .plan {
     padding: var(--space-6);
   }
-  .plan--solo {
+  .plan--free {
     margin-block-start: var(--space-6);
   }
   .soon {
@@ -1602,7 +1602,7 @@ html:lang(ar) .toc h2 {
   }
 }
 
-/* Family add-on: a quiet note inside the Family card, not a third plan */
+/* A quiet note inside the Premium card (prices by country), not a third plan */
 .plan-addon {
   padding-block-start: var(--space-4);
   border-block-start: 1px dashed var(--color-hairline-strong);
